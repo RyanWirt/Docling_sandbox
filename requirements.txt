@@ -1,0 +1,5 @@
+docling==2.70.0
+elasticsearch==8.17.2
+fastapi==0.115.12
+python-multipart==0.0.20
+uvicorn==0.34.0
